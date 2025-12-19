@@ -1,0 +1,537 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #FFFFFF;
+    background-image: url('./image/kreml_zdaniia_arhitektura_160540_1920x1080.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    opacity: 1;
+    color: #333;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-weight: 500;
+    color: #1E90FF;
+    margin: 0;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+h2.section-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+h2.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #FF4500, #1E90FF);
+    margin: 10px auto;
+    border-radius: 2px;
+}
+
+.header {
+    background: linear-gradient(135deg, #F0F8FF 0%, #E6E6FA 100%);
+    color: #000;
+    text-align: center;
+    padding: 60px 20px 40px;
+    border-bottom: 1px solid #DDD;
+}
+
+.background-container {
+    margin-bottom: 10px;
+}
+
+.text-container h1 {
+    letter-spacing: 1px;
+}
+
+.user-greeting {
+    margin-top: 8px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.poznai-text p {
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 20px auto;
+    color: #666;
+}
+
+/* Верхнее меню как "таблица"-навигация */
+
+.table {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 30px 0;
+    gap: 15px;
+}
+
+.table a {
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid #E0E0E0;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 400;
+    color: #333;
+    text-decoration: none;
+}
+
+.table a:hover {
+    background: #1E90FF;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.table .rh {
+    font-weight: 500;
+}
+
+/* Общие текстовые блоки */
+
+.putesh, .ot_drev {
+    margin: 15px auto;
+    font-size: 1em;
+    max-width: 700px;
+    color: #555;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Блок с картинками на главной */
+
+.nav-section {
+    padding: 50px 0;
+    background: #FAFAFA;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 1100px;
+}
+
+.section-subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.grid-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.grid-img:hover {
+    transform: scale(1.05);
+}
+
+/* Основные инфо-секции */
+
+.info-section {
+    padding: 50px 0;
+    background: #FFFFFF;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+}
+
+.info-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    border: none;
+}
+
+.info-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+}
+
+.card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.figure-text, .card-text {
+    padding: 25px;
+}
+
+.figure-text h3, .event-card h3, .military-card h3, .region-card h3 {
+    margin-bottom: 15px;
+    color: #FF4500;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    border-left: 3px solid #1E90FF;
+}
+
+.hist-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #1E90FF, #FF4500);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.hist-btn:hover {
+    background: linear-gradient(90deg, #FF4500, #1E90FF);
+    transform: scale(1.05);
+}
+
+.figure-card, .event-card, .military-card, .region-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.figure-img, .event-img, .military-img, .region-img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
+
+.intro-text {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* Таблица-хронология */
+
+.history-table-section {
+    padding: 40px 0;
+    background: #FFFFFF;
+}
+
+.history-table-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #FAFAFA;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.history-table thead {
+    background: linear-gradient(90deg, #1E90FF, #FF4500);
+    color: #fff;
+}
+
+.history-table th,
+.history-table td {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid #E0E0E0;
+    font-size: 0.95em;
+}
+
+.history-table tr:nth-child(even) td {
+    background-color: #F5F7FA;
+}
+
+/* Видео и аудио */
+
+.video-section,
+.audio-section {
+    padding: 40px 0;
+    background-color: #FFFFFF;
+}
+
+.video-section video,
+.audio-section audio {
+    display: block;
+    margin: 15px auto;
+}
+
+/* Формы */
+
+.contact {
+    padding: 40px 0 60px;
+    background: #FFFFFF;
+}
+
+.contact-form,
+.region-form {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label,
+.region-form label {
+    text-align: left;
+    font-weight: 500;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea,
+.region-form select {
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #CCC;
+    font-size: 0.95em;
+}
+
+.contact-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.contact-form button,
+.region-form button {
+    align-self: flex-start;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: linear-gradient(90deg, #1E90FF, #FF4500);
+    color: #fff;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-top: 5px;
+}
+
+.contact-form button:hover,
+.region-form button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.form-message,
+.region-output {
+    margin-top: 10px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+/* Подвал */
+
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* Адаптивность */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+
+    .table {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .text-container h1 {
+        font-size: 1.8em;
+    }
+
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* --- Общий текст внутри новых карточек --- */
+
+.info-card p {
+    margin-bottom: 0.6rem;
+    line-height: 1.6;
+}
+
+/* Списки в карточках с дополнительной информацией */
+.info-card ul {
+    margin: 0.6rem 0 0.4rem;
+    padding-left: 1.2rem;
+    list-style: disc;
+}
+
+.info-card ul li {
+    margin-bottom: 0.25rem;
+}
+
+.info-card ul li strong {
+    font-weight: 600;
+}
+
+.info-section .intro-text {
+    max-width: 900px;
+    margin: 1rem auto 2rem;
+    font-size: 1.12rem;
+    line-height: 1.8;
+    font-weight: 500;
+    color: #000000;             
+    text-align: center;          
+}
+
+/* ---------- Карточки для новых разделов ---------- */
+
+.figure-card,
+.event-card,
+.military-card,
+.region-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Текстовый блок в карточках с длинным содержимым */
+.figure-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Заголовки внутри карточек */
+.info-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.3rem;
+}
+
+/* ---------- Изображения в карточках ---------- */
+
+.card-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-top: 0.4rem;
+}
+.figure-img,
+.event-img,
+.military-img,
+.region-img {
+    max-height: 260px;
+}
+
+
+.card-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+}
+
+
+@media (min-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------- Кнопки-ссылки внизу карточек (hist-btn) ---------- */
+
+.hist-btn {
+    display: inline-block;
+    margin-top: 0.4rem;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.9rem;
+    border-radius: 999px;
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: inherit;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.hist-btn:hover,
+.hist-btn:focus-visible {
+    background-color: rgba(255, 255, 255, 0.18);
+    transform: translateY(-1px);
+}
+
+.card-text > *:last-child {
+  margin-bottom: 0;
+}
